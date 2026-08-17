@@ -1,0 +1,20 @@
+# Ignore everything by default
+*
+
+# Un-ignore directories so git will look inside them
+!data/
+!model/
+
+# Un-ignore everything inside those directories
+!data/**
+!model/**
+
+# Un-ignore specific root-level files
+!.gitignore
+!README.md
+!LICENSE
+!utils.py
+!data_summary.py
+!dynamic_survival_prediction.py
+!dynamic_causal_inference.py
+!model_adaptation_and_gatekeeper.py
